@@ -16,6 +16,6 @@
   },
   "devDependencies": {
     "@graphql-hive/gateway": "3.0.1",
-    "@graphql-mesh/compose-cli": "1.8.4"
+    "@graphql-mesh/compose-cli": "2.0.0"
   }
 }
