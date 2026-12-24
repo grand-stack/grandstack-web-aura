@@ -24,7 +24,7 @@
     "neo4j-driver": "6.3.2"
   },
   "devDependencies": {
-    "@neo4j/graphql": "7.6.8",
+    "@neo4j/graphql": "7.6.9",
     "openapi-typescript": "7.13.0"
   }
 }
